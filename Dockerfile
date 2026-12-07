@@ -1,7 +1,7 @@
 
 ###################################
 #Build stage
-FROM golang:1.25-alpine AS build-env
+FROM golang:1.26.11-alpine AS build-env
 
 #ARG GOPROXY
 #ENV GOPROXY ${GOPROXY:-direct}
